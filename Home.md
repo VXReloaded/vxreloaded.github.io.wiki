@@ -1,1 +1,3 @@
-Welcome to the vxreloaded.github.io wiki!
+Welcome to VX Reloaded: A place for those feeling the nostalga of 1990s VX scene, and for those who want to write virii for fun, and not profit...
+
+... and welcome to our Wiki.
